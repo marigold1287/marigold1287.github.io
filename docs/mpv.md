@@ -11,7 +11,7 @@ find ~/Music -type f -iname '*.mp3' | mpv --no-video --af=dynaudnorm --shuffle -
 ```
 - `-`は標準出力のこと。見つかったファイルをプレイリストに追加する
 - `--no-video`はアートワーク等を表示させないためのオプション
-- `--af=dynaudnorm`は音量ノーマライズ
+- `--af=dynaudnorm`は音量ノーマライズ([リプレイゲイン](./replaygain.md)を設定したほうが良い)
 
 findをうまいこと使って聴きたい曲を抽出する...
 
